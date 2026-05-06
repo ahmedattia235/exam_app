@@ -13,4 +13,4 @@ def index():
     return render_template('index.html', ip=ip_addr, time=local_time, os=os_info, release=os_release)
 
 if __name__ == '__main__':
-    app.run(host='0.0.0.0', port=8080, threaded=False)
+    app.run(host='0.0.0.0', port=5050, threaded=False)

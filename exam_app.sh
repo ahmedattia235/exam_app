@@ -18,4 +18,4 @@ docker build -t exam-app .
 docker rm -f exam-app 2>/dev/null || true
 
 # Run the container
-docker run -d -p 8080:8080 --name exam-app exam-app
+docker run -d -p 5050:5050 --name exam-app exam-app
